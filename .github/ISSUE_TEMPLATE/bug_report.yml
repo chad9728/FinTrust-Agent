@@ -1,0 +1,47 @@
+name: Bug report
+description: Report a reproducible problem in the offline MVP
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting a problem. Do not include private financial documents, credentials, or personal data.
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What did you expect to happen?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      description: Include the structured status, termination reason, and relevant error output.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Minimal reproduction
+      description: Provide the command, minimal synthetic input, configuration, and dataset references needed to reproduce the issue.
+      placeholder: "PYTHONPATH=src python -m fintrust_agent.cli ask ..."
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Python version, operating system, project version/commit, and retrieval configuration.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Safety and reproducibility
+      options:
+        - label: I used only public, licensed, or synthetic data.
+          required: true
+        - label: I removed credentials, absolute private paths, and private documents from the report.
+          required: true

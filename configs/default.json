@@ -1,0 +1,22 @@
+{
+  "document_paths": [
+    "examples/documents/beichen-bank-2024.md",
+    "examples/documents/yunshan-insurance-2024.md",
+    "examples/documents/mingyuan-valuation-policy.md"
+  ],
+  "dataset_path": "evals/data/questions.json",
+  "retrieval": {
+    "top_k": 4,
+    "bm25_k1": 1.5,
+    "bm25_b": 0.75,
+    "hash_dimensions": 128,
+    "rrf_k": 60,
+    "coverage_weight": 0.25
+  },
+  "workflow": {
+    "max_steps": 6,
+    "max_retries": 1,
+    "min_coverage": 0.7,
+    "tool_timeout_seconds": 5.0
+  }
+}

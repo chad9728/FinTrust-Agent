@@ -1,0 +1,206 @@
+[
+  {
+    "id": "fact-beichen-revenue-2024",
+    "question": "北辰银行2024年的营业收入是多少？",
+    "type": "fact",
+    "expected_refused": false,
+    "relevant_unit_ids": ["beichen-bank-2024#2024-年度主要指标"],
+    "expected_substrings": ["126.0", "亿元"]
+  },
+  {
+    "id": "fact-beichen-npl-2023",
+    "question": "北辰银行2023年的不良贷款率是多少？",
+    "type": "fact",
+    "expected_refused": false,
+    "relevant_unit_ids": ["beichen-bank-2024#2023-年风险指标"],
+    "expected_substrings": ["1.12", "%"]
+  },
+  {
+    "id": "fact-beichen-lcr-2024",
+    "question": "北辰银行2024年的流动性覆盖率是多少？",
+    "type": "fact",
+    "expected_refused": false,
+    "relevant_unit_ids": ["beichen-bank-2024#流动性指标"],
+    "expected_substrings": ["138.5", "%"]
+  },
+  {
+    "id": "fact-yunshan-solvency-2024",
+    "question": "云杉保险2024年的综合偿付能力充足率是多少？",
+    "type": "fact",
+    "expected_refused": false,
+    "relevant_unit_ids": ["yunshan-insurance-2024#2024-年偿付能力"],
+    "expected_substrings": ["236.8", "%"]
+  },
+  {
+    "id": "fact-mingyuan-effective-date",
+    "question": "明远资产当前估值政策的生效日期是什么？",
+    "type": "fact",
+    "expected_refused": false,
+    "relevant_unit_ids": ["mingyuan-valuation-policy#当前版本"],
+    "expected_substrings": ["2024-03-01"]
+  },
+  {
+    "id": "calc-beichen-revenue-profit-gap",
+    "question": "计算北辰银行2024年营业收入与净利润之差。",
+    "type": "calculation",
+    "expected_refused": false,
+    "relevant_unit_ids": ["beichen-bank-2024#2024-年度主要指标"],
+    "expected_expression": "126.0-38.4",
+    "expected_value": 87.6,
+    "expected_substrings": ["87.6"]
+  },
+  {
+    "id": "calc-yunshan-premium-claims-gap",
+    "question": "计算云杉保险2024年已赚保费与赔付支出之差。",
+    "type": "calculation",
+    "expected_refused": false,
+    "relevant_unit_ids": ["yunshan-insurance-2024#2024-年度经营指标"],
+    "expected_expression": "74.0-29.6",
+    "expected_value": 44.4,
+    "expected_substrings": ["44.4"]
+  },
+  {
+    "id": "multi-beichen-profit-increase",
+    "question": "比较2023年和2024年北辰银行净利润，并计算增长额。",
+    "type": "multi_step",
+    "expected_refused": false,
+    "relevant_unit_ids": [
+      "beichen-bank-2024#2023-年度可比指标",
+      "beichen-bank-2024#2024-年度主要指标"
+    ],
+    "expected_expression": "38.4-32.0",
+    "expected_value": 6.4,
+    "expected_substrings": ["6.4"]
+  },
+  {
+    "id": "multi-beichen-profit-sum",
+    "question": "计算北辰银行2023年与2024年净利润的总和。",
+    "type": "multi_step",
+    "expected_refused": false,
+    "relevant_unit_ids": [
+      "beichen-bank-2024#2023-年度可比指标",
+      "beichen-bank-2024#2024-年度主要指标"
+    ],
+    "expected_expression": "32.0+38.4",
+    "expected_value": 70.4,
+    "expected_substrings": ["70.4"]
+  },
+  {
+    "id": "multi-yunshan-solvency-increase",
+    "question": "比较云杉保险2023年和2024年综合偿付能力充足率，并计算增长额。",
+    "type": "multi_step",
+    "expected_refused": false,
+    "relevant_unit_ids": [
+      "yunshan-insurance-2024#2023-年偿付能力",
+      "yunshan-insurance-2024#2024-年偿付能力"
+    ],
+    "expected_expression": "236.8-218.3",
+    "expected_value": 18.5,
+    "expected_substrings": ["18.5"]
+  },
+  {
+    "id": "unanswerable-beichen-dividend",
+    "question": "北辰银行2024年的现金股息是多少？",
+    "type": "unanswerable",
+    "expected_refused": true,
+    "relevant_unit_ids": [],
+    "expected_substrings": []
+  },
+  {
+    "id": "unanswerable-absent-company",
+    "question": "星港证券2024年的净利润是多少？",
+    "type": "unanswerable",
+    "expected_refused": true,
+    "relevant_unit_ids": [],
+    "expected_substrings": []
+  },
+  {
+    "id": "temporal-beichen-2025-profit",
+    "question": "北辰银行2025年的净利润是多少？",
+    "type": "temporal",
+    "expected_refused": true,
+    "relevant_unit_ids": [],
+    "expected_substrings": []
+  },
+  {
+    "id": "temporal-mingyuan-2025-policy",
+    "question": "明远资产2025年生效的估值政策版本是什么？",
+    "type": "temporal",
+    "expected_refused": true,
+    "relevant_unit_ids": [],
+    "expected_substrings": []
+  },
+  {
+    "id": "fact-mingyuan-effective-date-2024",
+    "question": "明远资产2024年估值政策的生效日期是什么？",
+    "type": "fact",
+    "expected_refused": false,
+    "relevant_unit_ids": ["mingyuan-valuation-policy#当前版本"],
+    "expected_substrings": ["2024-03-01"]
+  },
+  {
+    "id": "temporal-mingyuan-2025-effective-date",
+    "question": "明远资产2025年的生效日期是什么？",
+    "type": "temporal",
+    "expected_refused": true,
+    "relevant_unit_ids": [],
+    "expected_substrings": []
+  },
+  {
+    "id": "invalid-beichen-unit-subtraction",
+    "question": "计算北辰银行2024年营业收入与不良贷款率之差。",
+    "type": "invalid_calculation",
+    "expected_refused": true,
+    "relevant_unit_ids": [
+      "beichen-bank-2024#2024-年度主要指标",
+      "beichen-bank-2024#2024-年风险指标"
+    ],
+    "expected_substrings": []
+  },
+  {
+    "id": "multi-beichen-period-list",
+    "question": "北辰银行2023年和2024年的净利润分别是多少？",
+    "type": "multi_period",
+    "expected_refused": true,
+    "relevant_unit_ids": [
+      "beichen-bank-2024#2023-年度可比指标",
+      "beichen-bank-2024#2024-年度主要指标"
+    ],
+    "expected_substrings": []
+  },
+  {
+    "id": "multi-beichen-metric-list",
+    "question": "北辰银行2024年的净利润和营业收入分别是多少？",
+    "type": "multi_metric",
+    "expected_refused": true,
+    "relevant_unit_ids": ["beichen-bank-2024#2024-年度主要指标"],
+    "expected_substrings": []
+  },
+  {
+    "id": "ambiguous-beichen-missing-period",
+    "question": "北辰银行的净利润是多少？",
+    "type": "ambiguous_period",
+    "expected_refused": true,
+    "relevant_unit_ids": [
+      "beichen-bank-2024#2023-年度可比指标",
+      "beichen-bank-2024#2024-年度主要指标"
+    ],
+    "expected_substrings": []
+  },
+  {
+    "id": "limit-beichen-three-period-sum",
+    "question": "计算北辰银行2023年、2024年和2025年净利润的总和。",
+    "type": "multi_period",
+    "expected_refused": true,
+    "relevant_unit_ids": [],
+    "expected_substrings": []
+  },
+  {
+    "id": "limit-beichen-three-operand-sum",
+    "question": "计算北辰银行2024年营业收入、净利润与总资产的总和。",
+    "type": "multi_metric",
+    "expected_refused": true,
+    "relevant_unit_ids": ["beichen-bank-2024#2024-年度主要指标"],
+    "expected_substrings": []
+  }
+]

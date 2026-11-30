@@ -1,0 +1,1400 @@
+{
+  "schema_version": "1.1",
+  "dataset_cases": 22,
+  "retrieval": {
+    "bm25": {
+      "queries": 16,
+      "k": 5,
+      "recall_at_k": 1.0,
+      "mrr_at_k": 0.9375,
+      "hit_rate_at_k": 1.0,
+      "per_query": {
+        "fact-beichen-revenue-2024": {
+          "ranked_unit_ids": [
+            "beichen-bank-2024#2023-年度可比指标",
+            "beichen-bank-2024#2024-年度主要指标",
+            "beichen-bank-2024#重要声明",
+            "beichen-bank-2024#未披露事项",
+            "beichen-bank-2024#2024-年风险指标"
+          ],
+          "relevant_unit_ids": [
+            "beichen-bank-2024#2024-年度主要指标"
+          ],
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 0.5
+        },
+        "fact-beichen-npl-2023": {
+          "ranked_unit_ids": [
+            "beichen-bank-2024#2023-年风险指标",
+            "beichen-bank-2024#2024-年风险指标",
+            "beichen-bank-2024#重要声明",
+            "beichen-bank-2024#2023-年度可比指标",
+            "beichen-bank-2024#流动性指标"
+          ],
+          "relevant_unit_ids": [
+            "beichen-bank-2024#2023-年风险指标"
+          ],
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        "fact-beichen-lcr-2024": {
+          "ranked_unit_ids": [
+            "beichen-bank-2024#流动性指标",
+            "beichen-bank-2024#2024-年风险指标",
+            "beichen-bank-2024#2023-年风险指标",
+            "beichen-bank-2024#重要声明",
+            "beichen-bank-2024#2023-年度可比指标"
+          ],
+          "relevant_unit_ids": [
+            "beichen-bank-2024#流动性指标"
+          ],
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        "fact-yunshan-solvency-2024": {
+          "ranked_unit_ids": [
+            "yunshan-insurance-2024#2024-年偿付能力",
+            "yunshan-insurance-2024#2023-年偿付能力",
+            "yunshan-insurance-2024#未披露事项",
+            "yunshan-insurance-2024#2024-年度经营指标",
+            "yunshan-insurance-2024#重要声明"
+          ],
+          "relevant_unit_ids": [
+            "yunshan-insurance-2024#2024-年偿付能力"
+          ],
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        "fact-mingyuan-effective-date": {
+          "ranked_unit_ids": [
+            "mingyuan-valuation-policy#当前版本",
+            "mingyuan-valuation-policy#版本边界",
+            "mingyuan-valuation-policy#重要声明",
+            "mingyuan-valuation-policy#非活跃市场处理",
+            "mingyuan-valuation-policy#公允价值层次"
+          ],
+          "relevant_unit_ids": [
+            "mingyuan-valuation-policy#当前版本"
+          ],
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        "calc-beichen-revenue-profit-gap": {
+          "ranked_unit_ids": [
+            "beichen-bank-2024#2024-年度主要指标",
+            "beichen-bank-2024#2023-年度可比指标",
+            "yunshan-insurance-2024#重要声明",
+            "beichen-bank-2024#重要声明",
+            "beichen-bank-2024#未披露事项"
+          ],
+          "relevant_unit_ids": [
+            "beichen-bank-2024#2024-年度主要指标"
+          ],
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        "calc-yunshan-premium-claims-gap": {
+          "ranked_unit_ids": [
+            "yunshan-insurance-2024#2024-年度经营指标",
+            "yunshan-insurance-2024#重要声明",
+            "yunshan-insurance-2024#2024-年偿付能力",
+            "yunshan-insurance-2024#2023-年偿付能力",
+            "yunshan-insurance-2024#2024-年服务指标"
+          ],
+          "relevant_unit_ids": [
+            "yunshan-insurance-2024#2024-年度经营指标"
+          ],
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        "multi-beichen-profit-increase": {
+          "ranked_unit_ids": [
+            "beichen-bank-2024#2023-年度可比指标",
+            "beichen-bank-2024#2024-年度主要指标",
+            "beichen-bank-2024#流动性指标",
+            "beichen-bank-2024#重要声明",
+            "yunshan-insurance-2024#重要声明"
+          ],
+          "relevant_unit_ids": [
+            "beichen-bank-2024#2023-年度可比指标",
+            "beichen-bank-2024#2024-年度主要指标"
+          ],
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        "multi-beichen-profit-sum": {
+          "ranked_unit_ids": [
+            "beichen-bank-2024#2024-年度主要指标",
+            "beichen-bank-2024#2023-年度可比指标",
+            "yunshan-insurance-2024#重要声明",
+            "beichen-bank-2024#重要声明",
+            "beichen-bank-2024#流动性指标"
+          ],
+          "relevant_unit_ids": [
+            "beichen-bank-2024#2023-年度可比指标",
+            "beichen-bank-2024#2024-年度主要指标"
+          ],
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        "multi-yunshan-solvency-increase": {
+          "ranked_unit_ids": [
+            "yunshan-insurance-2024#2023-年偿付能力",
+            "yunshan-insurance-2024#2024-年偿付能力",
+            "yunshan-insurance-2024#未披露事项",
+            "yunshan-insurance-2024#重要声明",
+            "yunshan-insurance-2024#2024-年度经营指标"
+          ],
+          "relevant_unit_ids": [
+            "yunshan-insurance-2024#2023-年偿付能力",
+            "yunshan-insurance-2024#2024-年偿付能力"
+          ],
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        "fact-mingyuan-effective-date-2024": {
+          "ranked_unit_ids": [
+            "mingyuan-valuation-policy#当前版本",
+            "mingyuan-valuation-policy#版本边界",
+            "mingyuan-valuation-policy#重要声明",
+            "mingyuan-valuation-policy#公允价值层次",
+            "mingyuan-valuation-policy#非活跃市场处理"
+          ],
+          "relevant_unit_ids": [
+            "mingyuan-valuation-policy#当前版本"
+          ],
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        "invalid-beichen-unit-subtraction": {
+          "ranked_unit_ids": [
+            "beichen-bank-2024#2024-年风险指标",
+            "beichen-bank-2024#2023-年风险指标",
+            "beichen-bank-2024#2024-年度主要指标",
+            "beichen-bank-2024#2023-年度可比指标",
+            "yunshan-insurance-2024#重要声明"
+          ],
+          "relevant_unit_ids": [
+            "beichen-bank-2024#2024-年度主要指标",
+            "beichen-bank-2024#2024-年风险指标"
+          ],
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        "multi-beichen-period-list": {
+          "ranked_unit_ids": [
+            "beichen-bank-2024#2023-年度可比指标",
+            "beichen-bank-2024#2024-年度主要指标",
+            "beichen-bank-2024#重要声明",
+            "beichen-bank-2024#未披露事项",
+            "beichen-bank-2024#流动性指标"
+          ],
+          "relevant_unit_ids": [
+            "beichen-bank-2024#2023-年度可比指标",
+            "beichen-bank-2024#2024-年度主要指标"
+          ],
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        "multi-beichen-metric-list": {
+          "ranked_unit_ids": [
+            "beichen-bank-2024#2023-年度可比指标",
+            "beichen-bank-2024#2024-年度主要指标",
+            "beichen-bank-2024#未披露事项",
+            "beichen-bank-2024#重要声明",
+            "beichen-bank-2024#流动性指标"
+          ],
+          "relevant_unit_ids": [
+            "beichen-bank-2024#2024-年度主要指标"
+          ],
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 0.5
+        },
+        "ambiguous-beichen-missing-period": {
+          "ranked_unit_ids": [
+            "beichen-bank-2024#2023-年度可比指标",
+            "beichen-bank-2024#2024-年度主要指标",
+            "beichen-bank-2024#重要声明",
+            "beichen-bank-2024#流动性指标",
+            "beichen-bank-2024#2023-年风险指标"
+          ],
+          "relevant_unit_ids": [
+            "beichen-bank-2024#2023-年度可比指标",
+            "beichen-bank-2024#2024-年度主要指标"
+          ],
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        "limit-beichen-three-operand-sum": {
+          "ranked_unit_ids": [
+            "beichen-bank-2024#2024-年度主要指标",
+            "beichen-bank-2024#2023-年度可比指标",
+            "yunshan-insurance-2024#重要声明",
+            "beichen-bank-2024#重要声明",
+            "beichen-bank-2024#流动性指标"
+          ],
+          "relevant_unit_ids": [
+            "beichen-bank-2024#2024-年度主要指标"
+          ],
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0
+        }
+      }
+    },
+    "hashing_vector_nonsemantic": {
+      "queries": 16,
+      "k": 5,
+      "recall_at_k": 1.0,
+      "mrr_at_k": 0.859375,
+      "hit_rate_at_k": 1.0,
+      "per_query": {
+        "fact-beichen-revenue-2024": {
+          "ranked_unit_ids": [
+            "beichen-bank-2024#2024-年度主要指标",
+            "beichen-bank-2024#2023-年度可比指标",
+            "beichen-bank-2024#2023-年风险指标",
+            "beichen-bank-2024#2024-年风险指标",
+            "beichen-bank-2024#未披露事项"
+          ],
+          "relevant_unit_ids": [
+            "beichen-bank-2024#2024-年度主要指标"
+          ],
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        "fact-beichen-npl-2023": {
+          "ranked_unit_ids": [
+            "beichen-bank-2024#2023-年风险指标",
+            "beichen-bank-2024#2024-年风险指标",
+            "beichen-bank-2024#2023-年度可比指标",
+            "beichen-bank-2024#未披露事项",
+            "beichen-bank-2024#2024-年度主要指标"
+          ],
+          "relevant_unit_ids": [
+            "beichen-bank-2024#2023-年风险指标"
+          ],
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        "fact-beichen-lcr-2024": {
+          "ranked_unit_ids": [
+            "beichen-bank-2024#流动性指标",
+            "beichen-bank-2024#2024-年风险指标",
+            "beichen-bank-2024#2023-年风险指标",
+            "beichen-bank-2024#未披露事项",
+            "beichen-bank-2024#2024-年度主要指标"
+          ],
+          "relevant_unit_ids": [
+            "beichen-bank-2024#流动性指标"
+          ],
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        "fact-yunshan-solvency-2024": {
+          "ranked_unit_ids": [
+            "yunshan-insurance-2024#2024-年偿付能力",
+            "yunshan-insurance-2024#2023-年偿付能力",
+            "yunshan-insurance-2024#未披露事项",
+            "yunshan-insurance-2024#重要声明",
+            "yunshan-insurance-2024#2024-年度经营指标"
+          ],
+          "relevant_unit_ids": [
+            "yunshan-insurance-2024#2024-年偿付能力"
+          ],
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        "fact-mingyuan-effective-date": {
+          "ranked_unit_ids": [
+            "mingyuan-valuation-policy#当前版本",
+            "mingyuan-valuation-policy#重要声明",
+            "mingyuan-valuation-policy#非活跃市场处理",
+            "mingyuan-valuation-policy#版本边界",
+            "mingyuan-valuation-policy#公允价值层次"
+          ],
+          "relevant_unit_ids": [
+            "mingyuan-valuation-policy#当前版本"
+          ],
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        "calc-beichen-revenue-profit-gap": {
+          "ranked_unit_ids": [
+            "beichen-bank-2024#2024-年度主要指标",
+            "beichen-bank-2024#2023-年度可比指标",
+            "beichen-bank-2024#流动性指标",
+            "beichen-bank-2024#未披露事项",
+            "beichen-bank-2024#重要声明"
+          ],
+          "relevant_unit_ids": [
+            "beichen-bank-2024#2024-年度主要指标"
+          ],
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        "calc-yunshan-premium-claims-gap": {
+          "ranked_unit_ids": [
+            "yunshan-insurance-2024#2024-年度经营指标",
+            "yunshan-insurance-2024#2024-年服务指标",
+            "yunshan-insurance-2024#重要声明",
+            "beichen-bank-2024#流动性指标",
+            "beichen-bank-2024#2024-年度主要指标"
+          ],
+          "relevant_unit_ids": [
+            "yunshan-insurance-2024#2024-年度经营指标"
+          ],
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        "multi-beichen-profit-increase": {
+          "ranked_unit_ids": [
+            "beichen-bank-2024#2023-年风险指标",
+            "beichen-bank-2024#2024-年风险指标",
+            "beichen-bank-2024#流动性指标",
+            "beichen-bank-2024#2023-年度可比指标",
+            "beichen-bank-2024#2024-年度主要指标"
+          ],
+          "relevant_unit_ids": [
+            "beichen-bank-2024#2023-年度可比指标",
+            "beichen-bank-2024#2024-年度主要指标"
+          ],
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 0.25
+        },
+        "multi-beichen-profit-sum": {
+          "ranked_unit_ids": [
+            "beichen-bank-2024#流动性指标",
+            "beichen-bank-2024#2024-年度主要指标",
+            "beichen-bank-2024#2023-年风险指标",
+            "beichen-bank-2024#2024-年风险指标",
+            "beichen-bank-2024#2023-年度可比指标"
+          ],
+          "relevant_unit_ids": [
+            "beichen-bank-2024#2023-年度可比指标",
+            "beichen-bank-2024#2024-年度主要指标"
+          ],
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 0.5
+        },
+        "multi-yunshan-solvency-increase": {
+          "ranked_unit_ids": [
+            "yunshan-insurance-2024#2023-年偿付能力",
+            "yunshan-insurance-2024#2024-年偿付能力",
+            "yunshan-insurance-2024#2024-年度经营指标",
+            "yunshan-insurance-2024#未披露事项",
+            "yunshan-insurance-2024#2024-年服务指标"
+          ],
+          "relevant_unit_ids": [
+            "yunshan-insurance-2024#2023-年偿付能力",
+            "yunshan-insurance-2024#2024-年偿付能力"
+          ],
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        "fact-mingyuan-effective-date-2024": {
+          "ranked_unit_ids": [
+            "mingyuan-valuation-policy#重要声明",
+            "mingyuan-valuation-policy#当前版本",
+            "mingyuan-valuation-policy#版本边界",
+            "mingyuan-valuation-policy#非活跃市场处理",
+            "mingyuan-valuation-policy#公允价值层次"
+          ],
+          "relevant_unit_ids": [
+            "mingyuan-valuation-policy#当前版本"
+          ],
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 0.5
+        },
+        "invalid-beichen-unit-subtraction": {
+          "ranked_unit_ids": [
+            "beichen-bank-2024#2023-年风险指标",
+            "beichen-bank-2024#2024-年风险指标",
+            "beichen-bank-2024#2023-年度可比指标",
+            "beichen-bank-2024#2024-年度主要指标",
+            "beichen-bank-2024#流动性指标"
+          ],
+          "relevant_unit_ids": [
+            "beichen-bank-2024#2024-年度主要指标",
+            "beichen-bank-2024#2024-年风险指标"
+          ],
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 0.5
+        },
+        "multi-beichen-period-list": {
+          "ranked_unit_ids": [
+            "beichen-bank-2024#2024-年度主要指标",
+            "beichen-bank-2024#2023-年度可比指标",
+            "beichen-bank-2024#2024-年风险指标",
+            "beichen-bank-2024#2023-年风险指标",
+            "beichen-bank-2024#未披露事项"
+          ],
+          "relevant_unit_ids": [
+            "beichen-bank-2024#2023-年度可比指标",
+            "beichen-bank-2024#2024-年度主要指标"
+          ],
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        "multi-beichen-metric-list": {
+          "ranked_unit_ids": [
+            "beichen-bank-2024#2024-年度主要指标",
+            "beichen-bank-2024#2023-年度可比指标",
+            "yunshan-insurance-2024#重要声明",
+            "beichen-bank-2024#重要声明",
+            "beichen-bank-2024#未披露事项"
+          ],
+          "relevant_unit_ids": [
+            "beichen-bank-2024#2024-年度主要指标"
+          ],
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        "ambiguous-beichen-missing-period": {
+          "ranked_unit_ids": [
+            "beichen-bank-2024#2024-年度主要指标",
+            "beichen-bank-2024#2023-年度可比指标",
+            "beichen-bank-2024#重要声明",
+            "beichen-bank-2024#2024-年风险指标",
+            "beichen-bank-2024#流动性指标"
+          ],
+          "relevant_unit_ids": [
+            "beichen-bank-2024#2023-年度可比指标",
+            "beichen-bank-2024#2024-年度主要指标"
+          ],
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        "limit-beichen-three-operand-sum": {
+          "ranked_unit_ids": [
+            "beichen-bank-2024#2024-年度主要指标",
+            "beichen-bank-2024#2023-年度可比指标",
+            "beichen-bank-2024#重要声明",
+            "beichen-bank-2024#2024-年风险指标",
+            "mingyuan-valuation-policy#重要声明"
+          ],
+          "relevant_unit_ids": [
+            "beichen-bank-2024#2024-年度主要指标"
+          ],
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0
+        }
+      }
+    },
+    "hybrid_rrf": {
+      "queries": 16,
+      "k": 5,
+      "recall_at_k": 1.0,
+      "mrr_at_k": 0.90625,
+      "hit_rate_at_k": 1.0,
+      "per_query": {
+        "fact-beichen-revenue-2024": {
+          "ranked_unit_ids": [
+            "beichen-bank-2024#2023-年度可比指标",
+            "beichen-bank-2024#2024-年度主要指标",
+            "beichen-bank-2024#2023-年风险指标",
+            "beichen-bank-2024#2024-年风险指标",
+            "beichen-bank-2024#未披露事项"
+          ],
+          "relevant_unit_ids": [
+            "beichen-bank-2024#2024-年度主要指标"
+          ],
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 0.5
+        },
+        "fact-beichen-npl-2023": {
+          "ranked_unit_ids": [
+            "beichen-bank-2024#2023-年风险指标",
+            "beichen-bank-2024#2024-年风险指标",
+            "beichen-bank-2024#2023-年度可比指标",
+            "beichen-bank-2024#重要声明",
+            "beichen-bank-2024#未披露事项"
+          ],
+          "relevant_unit_ids": [
+            "beichen-bank-2024#2023-年风险指标"
+          ],
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        "fact-beichen-lcr-2024": {
+          "ranked_unit_ids": [
+            "beichen-bank-2024#流动性指标",
+            "beichen-bank-2024#2024-年风险指标",
+            "beichen-bank-2024#2023-年风险指标",
+            "beichen-bank-2024#未披露事项",
+            "beichen-bank-2024#重要声明"
+          ],
+          "relevant_unit_ids": [
+            "beichen-bank-2024#流动性指标"
+          ],
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        "fact-yunshan-solvency-2024": {
+          "ranked_unit_ids": [
+            "yunshan-insurance-2024#2024-年偿付能力",
+            "yunshan-insurance-2024#2023-年偿付能力",
+            "yunshan-insurance-2024#未披露事项",
+            "yunshan-insurance-2024#2024-年度经营指标",
+            "yunshan-insurance-2024#重要声明"
+          ],
+          "relevant_unit_ids": [
+            "yunshan-insurance-2024#2024-年偿付能力"
+          ],
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        "fact-mingyuan-effective-date": {
+          "ranked_unit_ids": [
+            "mingyuan-valuation-policy#当前版本",
+            "mingyuan-valuation-policy#重要声明",
+            "mingyuan-valuation-policy#版本边界",
+            "mingyuan-valuation-policy#非活跃市场处理",
+            "mingyuan-valuation-policy#公允价值层次"
+          ],
+          "relevant_unit_ids": [
+            "mingyuan-valuation-policy#当前版本"
+          ],
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        "calc-beichen-revenue-profit-gap": {
+          "ranked_unit_ids": [
+            "beichen-bank-2024#2024-年度主要指标",
+            "beichen-bank-2024#2023-年度可比指标",
+            "beichen-bank-2024#流动性指标",
+            "beichen-bank-2024#未披露事项",
+            "beichen-bank-2024#重要声明"
+          ],
+          "relevant_unit_ids": [
+            "beichen-bank-2024#2024-年度主要指标"
+          ],
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        "calc-yunshan-premium-claims-gap": {
+          "ranked_unit_ids": [
+            "yunshan-insurance-2024#2024-年度经营指标",
+            "yunshan-insurance-2024#重要声明",
+            "yunshan-insurance-2024#2024-年服务指标",
+            "yunshan-insurance-2024#2024-年偿付能力",
+            "yunshan-insurance-2024#2023-年偿付能力"
+          ],
+          "relevant_unit_ids": [
+            "yunshan-insurance-2024#2024-年度经营指标"
+          ],
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        "multi-beichen-profit-increase": {
+          "ranked_unit_ids": [
+            "beichen-bank-2024#2023-年度可比指标",
+            "beichen-bank-2024#流动性指标",
+            "beichen-bank-2024#2023-年风险指标",
+            "beichen-bank-2024#2024-年度主要指标",
+            "beichen-bank-2024#2024-年风险指标"
+          ],
+          "relevant_unit_ids": [
+            "beichen-bank-2024#2023-年度可比指标",
+            "beichen-bank-2024#2024-年度主要指标"
+          ],
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        "multi-beichen-profit-sum": {
+          "ranked_unit_ids": [
+            "beichen-bank-2024#2024-年度主要指标",
+            "beichen-bank-2024#流动性指标",
+            "beichen-bank-2024#2023-年度可比指标",
+            "beichen-bank-2024#2023-年风险指标",
+            "yunshan-insurance-2024#重要声明"
+          ],
+          "relevant_unit_ids": [
+            "beichen-bank-2024#2023-年度可比指标",
+            "beichen-bank-2024#2024-年度主要指标"
+          ],
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        "multi-yunshan-solvency-increase": {
+          "ranked_unit_ids": [
+            "yunshan-insurance-2024#2023-年偿付能力",
+            "yunshan-insurance-2024#2024-年偿付能力",
+            "yunshan-insurance-2024#未披露事项",
+            "yunshan-insurance-2024#2024-年度经营指标",
+            "yunshan-insurance-2024#重要声明"
+          ],
+          "relevant_unit_ids": [
+            "yunshan-insurance-2024#2023-年偿付能力",
+            "yunshan-insurance-2024#2024-年偿付能力"
+          ],
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        "fact-mingyuan-effective-date-2024": {
+          "ranked_unit_ids": [
+            "mingyuan-valuation-policy#当前版本",
+            "mingyuan-valuation-policy#重要声明",
+            "mingyuan-valuation-policy#版本边界",
+            "mingyuan-valuation-policy#公允价值层次",
+            "mingyuan-valuation-policy#非活跃市场处理"
+          ],
+          "relevant_unit_ids": [
+            "mingyuan-valuation-policy#当前版本"
+          ],
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        "invalid-beichen-unit-subtraction": {
+          "ranked_unit_ids": [
+            "beichen-bank-2024#2023-年风险指标",
+            "beichen-bank-2024#2024-年风险指标",
+            "beichen-bank-2024#2023-年度可比指标",
+            "beichen-bank-2024#2024-年度主要指标",
+            "beichen-bank-2024#重要声明"
+          ],
+          "relevant_unit_ids": [
+            "beichen-bank-2024#2024-年度主要指标",
+            "beichen-bank-2024#2024-年风险指标"
+          ],
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 0.5
+        },
+        "multi-beichen-period-list": {
+          "ranked_unit_ids": [
+            "beichen-bank-2024#2023-年度可比指标",
+            "beichen-bank-2024#2024-年度主要指标",
+            "beichen-bank-2024#重要声明",
+            "beichen-bank-2024#未披露事项",
+            "beichen-bank-2024#2024-年风险指标"
+          ],
+          "relevant_unit_ids": [
+            "beichen-bank-2024#2023-年度可比指标",
+            "beichen-bank-2024#2024-年度主要指标"
+          ],
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        "multi-beichen-metric-list": {
+          "ranked_unit_ids": [
+            "beichen-bank-2024#2023-年度可比指标",
+            "beichen-bank-2024#2024-年度主要指标",
+            "beichen-bank-2024#未披露事项",
+            "beichen-bank-2024#重要声明",
+            "yunshan-insurance-2024#重要声明"
+          ],
+          "relevant_unit_ids": [
+            "beichen-bank-2024#2024-年度主要指标"
+          ],
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 0.5
+        },
+        "ambiguous-beichen-missing-period": {
+          "ranked_unit_ids": [
+            "beichen-bank-2024#2023-年度可比指标",
+            "beichen-bank-2024#2024-年度主要指标",
+            "beichen-bank-2024#重要声明",
+            "beichen-bank-2024#流动性指标",
+            "beichen-bank-2024#2024-年风险指标"
+          ],
+          "relevant_unit_ids": [
+            "beichen-bank-2024#2023-年度可比指标",
+            "beichen-bank-2024#2024-年度主要指标"
+          ],
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        "limit-beichen-three-operand-sum": {
+          "ranked_unit_ids": [
+            "beichen-bank-2024#2024-年度主要指标",
+            "beichen-bank-2024#2023-年度可比指标",
+            "beichen-bank-2024#重要声明",
+            "yunshan-insurance-2024#重要声明",
+            "beichen-bank-2024#2024-年风险指标"
+          ],
+          "relevant_unit_ids": [
+            "beichen-bank-2024#2024-年度主要指标"
+          ],
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0
+        }
+      }
+    }
+  },
+  "workflow": {
+    "mode": "offline-extractive-template-no-llm",
+    "system_error_count": 0,
+    "refusal_excluded_count": 0,
+    "refusal": {
+      "cases": 22,
+      "refusal_accuracy": 1.0,
+      "should_refuse_but_answered_rate": 0.0,
+      "over_refusal_rate": 0.0,
+      "confusion": {
+        "correct_refusal": 11,
+        "missed_refusal": 0,
+        "over_refusal": 0,
+        "correctly_answered": 11
+      }
+    },
+    "answerable_cases": 11,
+    "answerable_system_error_count": 0,
+    "answerable_abnormal_count": 0,
+    "answer_accuracy": 1.0,
+    "calculation_cases": 5,
+    "calculation_accuracy": 1.0,
+    "calculator_tool_success_rate": 1.0,
+    "evidence_gold_cases": 11,
+    "evidence_recall": 1.0,
+    "evidence_hit_rate": 1.0,
+    "invalid_evidence_cases": 0,
+    "supported_answer_accuracy": 1.0,
+    "per_case": [
+      {
+        "id": "fact-beichen-revenue-2024",
+        "status": "answered",
+        "type": "fact",
+        "expected_refused": false,
+        "relevant_unit_ids": [
+          "beichen-bank-2024#2024-年度主要指标"
+        ],
+        "refused": false,
+        "refusal_correct": true,
+        "answer_correct": true,
+        "answer": "根据 beichen-bank-2024（版本 1.0），营业收入：126.0 亿元。",
+        "reason": null,
+        "evidence_refs": [
+          {
+            "unit_id": "beichen-bank-2024#2024-年度主要指标",
+            "content_hash": "sha256:32f2ecb2024f047cc5ffeab3d1eeee8ff6c3973e24acb816a2a285375c397559"
+          }
+        ],
+        "evidence_unit_ids": [
+          "beichen-bank-2024#2024-年度主要指标"
+        ],
+        "evidence_valid": true,
+        "evidence_recall": 1.0,
+        "supported_answer": true,
+        "calculator_value": null,
+        "calculation_correct": null,
+        "steps": 1,
+        "termination": "answered",
+        "system_error": null
+      },
+      {
+        "id": "fact-beichen-npl-2023",
+        "status": "answered",
+        "type": "fact",
+        "expected_refused": false,
+        "relevant_unit_ids": [
+          "beichen-bank-2024#2023-年风险指标"
+        ],
+        "refused": false,
+        "refusal_correct": true,
+        "answer_correct": true,
+        "answer": "根据 beichen-bank-2024（版本 1.0），不良贷款率：1.12 %。",
+        "reason": null,
+        "evidence_refs": [
+          {
+            "unit_id": "beichen-bank-2024#2023-年风险指标",
+            "content_hash": "sha256:c86824f0172307ddac2336ed13ab5ec199f9aa5584edc65a30b3cfecdb1b93b7"
+          }
+        ],
+        "evidence_unit_ids": [
+          "beichen-bank-2024#2023-年风险指标"
+        ],
+        "evidence_valid": true,
+        "evidence_recall": 1.0,
+        "supported_answer": true,
+        "calculator_value": null,
+        "calculation_correct": null,
+        "steps": 1,
+        "termination": "answered",
+        "system_error": null
+      },
+      {
+        "id": "fact-beichen-lcr-2024",
+        "status": "answered",
+        "type": "fact",
+        "expected_refused": false,
+        "relevant_unit_ids": [
+          "beichen-bank-2024#流动性指标"
+        ],
+        "refused": false,
+        "refusal_correct": true,
+        "answer_correct": true,
+        "answer": "根据 beichen-bank-2024（版本 1.0），流动性覆盖率：138.5 %。",
+        "reason": null,
+        "evidence_refs": [
+          {
+            "unit_id": "beichen-bank-2024#流动性指标",
+            "content_hash": "sha256:69e2b104f7da162a6b9eb1f20b1d3d81ff3d3739c4ad3974ab4fbe685c1356fb"
+          }
+        ],
+        "evidence_unit_ids": [
+          "beichen-bank-2024#流动性指标"
+        ],
+        "evidence_valid": true,
+        "evidence_recall": 1.0,
+        "supported_answer": true,
+        "calculator_value": null,
+        "calculation_correct": null,
+        "steps": 1,
+        "termination": "answered",
+        "system_error": null
+      },
+      {
+        "id": "fact-yunshan-solvency-2024",
+        "status": "answered",
+        "type": "fact",
+        "expected_refused": false,
+        "relevant_unit_ids": [
+          "yunshan-insurance-2024#2024-年偿付能力"
+        ],
+        "refused": false,
+        "refusal_correct": true,
+        "answer_correct": true,
+        "answer": "根据 yunshan-insurance-2024（版本 1.0），综合偿付能力充足率：236.8 %。",
+        "reason": null,
+        "evidence_refs": [
+          {
+            "unit_id": "yunshan-insurance-2024#2024-年偿付能力",
+            "content_hash": "sha256:ea947888260dfb903dc93d32a1e89393b33c63d501e5437a4fae132b4cdf2393"
+          }
+        ],
+        "evidence_unit_ids": [
+          "yunshan-insurance-2024#2024-年偿付能力"
+        ],
+        "evidence_valid": true,
+        "evidence_recall": 1.0,
+        "supported_answer": true,
+        "calculator_value": null,
+        "calculation_correct": null,
+        "steps": 1,
+        "termination": "answered",
+        "system_error": null
+      },
+      {
+        "id": "fact-mingyuan-effective-date",
+        "status": "answered",
+        "type": "fact",
+        "expected_refused": false,
+        "relevant_unit_ids": [
+          "mingyuan-valuation-policy#当前版本"
+        ],
+        "refused": false,
+        "refusal_correct": true,
+        "answer_correct": true,
+        "answer": "根据 mingyuan-valuation-policy（版本 MYP-2024-01），生效日期为 2024-03-01。",
+        "reason": null,
+        "evidence_refs": [
+          {
+            "unit_id": "mingyuan-valuation-policy#当前版本",
+            "content_hash": "sha256:afb5a3fce3b08752224929dbcdcc96eb4c3abcb21ca40ad96386d36cc0c4f06b"
+          }
+        ],
+        "evidence_unit_ids": [
+          "mingyuan-valuation-policy#当前版本"
+        ],
+        "evidence_valid": true,
+        "evidence_recall": 1.0,
+        "supported_answer": true,
+        "calculator_value": null,
+        "calculation_correct": null,
+        "steps": 1,
+        "termination": "answered",
+        "system_error": null
+      },
+      {
+        "id": "calc-beichen-revenue-profit-gap",
+        "status": "answered",
+        "type": "calculation",
+        "expected_refused": false,
+        "relevant_unit_ids": [
+          "beichen-bank-2024#2024-年度主要指标"
+        ],
+        "refused": false,
+        "refusal_correct": true,
+        "answer_correct": true,
+        "answer": "按证据中的 营业收入 抽取值计算：126.0 - 38.4 = 87.6 亿元。该结果由安全 AST 计算器产生。",
+        "reason": null,
+        "evidence_refs": [
+          {
+            "unit_id": "beichen-bank-2024#2024-年度主要指标",
+            "content_hash": "sha256:32f2ecb2024f047cc5ffeab3d1eeee8ff6c3973e24acb816a2a285375c397559"
+          }
+        ],
+        "evidence_unit_ids": [
+          "beichen-bank-2024#2024-年度主要指标"
+        ],
+        "evidence_valid": true,
+        "evidence_recall": 1.0,
+        "supported_answer": true,
+        "calculator_value": 87.6,
+        "calculation_correct": true,
+        "steps": 2,
+        "termination": "answered",
+        "system_error": null
+      },
+      {
+        "id": "calc-yunshan-premium-claims-gap",
+        "status": "answered",
+        "type": "calculation",
+        "expected_refused": false,
+        "relevant_unit_ids": [
+          "yunshan-insurance-2024#2024-年度经营指标"
+        ],
+        "refused": false,
+        "refusal_correct": true,
+        "answer_correct": true,
+        "answer": "按证据中的 已赚保费 抽取值计算：74.0 - 29.6 = 44.4 亿元。该结果由安全 AST 计算器产生。",
+        "reason": null,
+        "evidence_refs": [
+          {
+            "unit_id": "yunshan-insurance-2024#2024-年度经营指标",
+            "content_hash": "sha256:4aa611d1403e5b0a6d0c80b5f86d694cfe798f796cbf3b9637fa3eacfa2eee2e"
+          }
+        ],
+        "evidence_unit_ids": [
+          "yunshan-insurance-2024#2024-年度经营指标"
+        ],
+        "evidence_valid": true,
+        "evidence_recall": 1.0,
+        "supported_answer": true,
+        "calculator_value": 44.4,
+        "calculation_correct": true,
+        "steps": 2,
+        "termination": "answered",
+        "system_error": null
+      },
+      {
+        "id": "multi-beichen-profit-increase",
+        "status": "answered",
+        "type": "multi_step",
+        "expected_refused": false,
+        "relevant_unit_ids": [
+          "beichen-bank-2024#2023-年度可比指标",
+          "beichen-bank-2024#2024-年度主要指标"
+        ],
+        "refused": false,
+        "refusal_correct": true,
+        "answer_correct": true,
+        "answer": "按证据中的 净利润 抽取值计算：38.4 - 32.0 = 6.4 亿元。该结果由安全 AST 计算器产生。",
+        "reason": null,
+        "evidence_refs": [
+          {
+            "unit_id": "beichen-bank-2024#2024-年度主要指标",
+            "content_hash": "sha256:32f2ecb2024f047cc5ffeab3d1eeee8ff6c3973e24acb816a2a285375c397559"
+          },
+          {
+            "unit_id": "beichen-bank-2024#2023-年度可比指标",
+            "content_hash": "sha256:97ecae26f7a34478a4dc5d19ec085651512ccdd6b9be00200b0c68adf0327482"
+          }
+        ],
+        "evidence_unit_ids": [
+          "beichen-bank-2024#2024-年度主要指标",
+          "beichen-bank-2024#2023-年度可比指标"
+        ],
+        "evidence_valid": true,
+        "evidence_recall": 1.0,
+        "supported_answer": true,
+        "calculator_value": 6.4,
+        "calculation_correct": true,
+        "steps": 3,
+        "termination": "answered",
+        "system_error": null
+      },
+      {
+        "id": "multi-beichen-profit-sum",
+        "status": "answered",
+        "type": "multi_step",
+        "expected_refused": false,
+        "relevant_unit_ids": [
+          "beichen-bank-2024#2023-年度可比指标",
+          "beichen-bank-2024#2024-年度主要指标"
+        ],
+        "refused": false,
+        "refusal_correct": true,
+        "answer_correct": true,
+        "answer": "按证据中的 净利润 抽取值计算：32.0 + 38.4 = 70.4 亿元。该结果由安全 AST 计算器产生。",
+        "reason": null,
+        "evidence_refs": [
+          {
+            "unit_id": "beichen-bank-2024#2023-年度可比指标",
+            "content_hash": "sha256:97ecae26f7a34478a4dc5d19ec085651512ccdd6b9be00200b0c68adf0327482"
+          },
+          {
+            "unit_id": "beichen-bank-2024#2024-年度主要指标",
+            "content_hash": "sha256:32f2ecb2024f047cc5ffeab3d1eeee8ff6c3973e24acb816a2a285375c397559"
+          }
+        ],
+        "evidence_unit_ids": [
+          "beichen-bank-2024#2023-年度可比指标",
+          "beichen-bank-2024#2024-年度主要指标"
+        ],
+        "evidence_valid": true,
+        "evidence_recall": 1.0,
+        "supported_answer": true,
+        "calculator_value": 70.4,
+        "calculation_correct": true,
+        "steps": 3,
+        "termination": "answered",
+        "system_error": null
+      },
+      {
+        "id": "multi-yunshan-solvency-increase",
+        "status": "answered",
+        "type": "multi_step",
+        "expected_refused": false,
+        "relevant_unit_ids": [
+          "yunshan-insurance-2024#2023-年偿付能力",
+          "yunshan-insurance-2024#2024-年偿付能力"
+        ],
+        "refused": false,
+        "refusal_correct": true,
+        "answer_correct": true,
+        "answer": "按证据中的 综合偿付能力充足率 抽取值计算：236.8 - 218.3 = 18.5 百分点。该结果由安全 AST 计算器产生。",
+        "reason": null,
+        "evidence_refs": [
+          {
+            "unit_id": "yunshan-insurance-2024#2024-年偿付能力",
+            "content_hash": "sha256:ea947888260dfb903dc93d32a1e89393b33c63d501e5437a4fae132b4cdf2393"
+          },
+          {
+            "unit_id": "yunshan-insurance-2024#2023-年偿付能力",
+            "content_hash": "sha256:82e27b4ab73a758b412050de8a8cda95c8f365a03c489705274b06a06a4f845f"
+          }
+        ],
+        "evidence_unit_ids": [
+          "yunshan-insurance-2024#2024-年偿付能力",
+          "yunshan-insurance-2024#2023-年偿付能力"
+        ],
+        "evidence_valid": true,
+        "evidence_recall": 1.0,
+        "supported_answer": true,
+        "calculator_value": 18.5,
+        "calculation_correct": true,
+        "steps": 3,
+        "termination": "answered",
+        "system_error": null
+      },
+      {
+        "id": "unanswerable-beichen-dividend",
+        "status": "refused",
+        "type": "unanswerable",
+        "expected_refused": true,
+        "relevant_unit_ids": [],
+        "refused": true,
+        "refusal_correct": true,
+        "answer_correct": null,
+        "answer": "无法根据当前离线文档可靠回答，因此拒答。",
+        "reason": "insufficient_positive_evidence",
+        "evidence_refs": [],
+        "evidence_unit_ids": [],
+        "evidence_valid": true,
+        "evidence_recall": null,
+        "supported_answer": null,
+        "calculator_value": null,
+        "calculation_correct": null,
+        "steps": 2,
+        "termination": "refused",
+        "system_error": null
+      },
+      {
+        "id": "unanswerable-absent-company",
+        "status": "refused",
+        "type": "unanswerable",
+        "expected_refused": true,
+        "relevant_unit_ids": [],
+        "refused": true,
+        "refusal_correct": true,
+        "answer_correct": null,
+        "answer": "无法根据当前离线文档可靠回答，因此拒答。",
+        "reason": "insufficient_positive_evidence",
+        "evidence_refs": [],
+        "evidence_unit_ids": [],
+        "evidence_valid": true,
+        "evidence_recall": null,
+        "supported_answer": null,
+        "calculator_value": null,
+        "calculation_correct": null,
+        "steps": 2,
+        "termination": "refused",
+        "system_error": null
+      },
+      {
+        "id": "temporal-beichen-2025-profit",
+        "status": "refused",
+        "type": "temporal",
+        "expected_refused": true,
+        "relevant_unit_ids": [],
+        "refused": true,
+        "refusal_correct": true,
+        "answer_correct": null,
+        "answer": "无法根据当前离线文档可靠回答，因此拒答。",
+        "reason": "insufficient_positive_evidence",
+        "evidence_refs": [],
+        "evidence_unit_ids": [],
+        "evidence_valid": true,
+        "evidence_recall": null,
+        "supported_answer": null,
+        "calculator_value": null,
+        "calculation_correct": null,
+        "steps": 2,
+        "termination": "refused",
+        "system_error": null
+      },
+      {
+        "id": "temporal-mingyuan-2025-policy",
+        "status": "refused",
+        "type": "temporal",
+        "expected_refused": true,
+        "relevant_unit_ids": [],
+        "refused": true,
+        "refusal_correct": true,
+        "answer_correct": null,
+        "answer": "无法根据当前离线文档可靠回答，因此拒答。",
+        "reason": "insufficient_positive_evidence",
+        "evidence_refs": [],
+        "evidence_unit_ids": [],
+        "evidence_valid": true,
+        "evidence_recall": null,
+        "supported_answer": null,
+        "calculator_value": null,
+        "calculation_correct": null,
+        "steps": 2,
+        "termination": "refused",
+        "system_error": null
+      },
+      {
+        "id": "fact-mingyuan-effective-date-2024",
+        "status": "answered",
+        "type": "fact",
+        "expected_refused": false,
+        "relevant_unit_ids": [
+          "mingyuan-valuation-policy#当前版本"
+        ],
+        "refused": false,
+        "refusal_correct": true,
+        "answer_correct": true,
+        "answer": "根据 mingyuan-valuation-policy（版本 MYP-2024-01），生效日期为 2024-03-01。",
+        "reason": null,
+        "evidence_refs": [
+          {
+            "unit_id": "mingyuan-valuation-policy#当前版本",
+            "content_hash": "sha256:afb5a3fce3b08752224929dbcdcc96eb4c3abcb21ca40ad96386d36cc0c4f06b"
+          }
+        ],
+        "evidence_unit_ids": [
+          "mingyuan-valuation-policy#当前版本"
+        ],
+        "evidence_valid": true,
+        "evidence_recall": 1.0,
+        "supported_answer": true,
+        "calculator_value": null,
+        "calculation_correct": null,
+        "steps": 1,
+        "termination": "answered",
+        "system_error": null
+      },
+      {
+        "id": "temporal-mingyuan-2025-effective-date",
+        "status": "refused",
+        "type": "temporal",
+        "expected_refused": true,
+        "relevant_unit_ids": [],
+        "refused": true,
+        "refusal_correct": true,
+        "answer_correct": null,
+        "answer": "无法根据当前离线文档可靠回答，因此拒答。",
+        "reason": "effective_date_year_mismatch",
+        "evidence_refs": [],
+        "evidence_unit_ids": [],
+        "evidence_valid": true,
+        "evidence_recall": null,
+        "supported_answer": null,
+        "calculator_value": null,
+        "calculation_correct": null,
+        "steps": 2,
+        "termination": "refused",
+        "system_error": null
+      },
+      {
+        "id": "invalid-beichen-unit-subtraction",
+        "status": "refused",
+        "type": "invalid_calculation",
+        "expected_refused": true,
+        "relevant_unit_ids": [
+          "beichen-bank-2024#2024-年度主要指标",
+          "beichen-bank-2024#2024-年风险指标"
+        ],
+        "refused": true,
+        "refusal_correct": true,
+        "answer_correct": null,
+        "answer": "无法根据当前离线文档可靠回答，因此拒答。",
+        "reason": "incompatible_units",
+        "evidence_refs": [],
+        "evidence_unit_ids": [],
+        "evidence_valid": true,
+        "evidence_recall": 0.0,
+        "supported_answer": null,
+        "calculator_value": null,
+        "calculation_correct": null,
+        "steps": 1,
+        "termination": "refused",
+        "system_error": null
+      },
+      {
+        "id": "multi-beichen-period-list",
+        "status": "refused",
+        "type": "multi_period",
+        "expected_refused": true,
+        "relevant_unit_ids": [
+          "beichen-bank-2024#2023-年度可比指标",
+          "beichen-bank-2024#2024-年度主要指标"
+        ],
+        "refused": true,
+        "refusal_correct": true,
+        "answer_correct": null,
+        "answer": "无法根据当前离线文档可靠回答，因此拒答。",
+        "reason": "unsupported_multi_period_question",
+        "evidence_refs": [],
+        "evidence_unit_ids": [],
+        "evidence_valid": true,
+        "evidence_recall": 0.0,
+        "supported_answer": null,
+        "calculator_value": null,
+        "calculation_correct": null,
+        "steps": 0,
+        "termination": "refused",
+        "system_error": null
+      },
+      {
+        "id": "multi-beichen-metric-list",
+        "status": "refused",
+        "type": "multi_metric",
+        "expected_refused": true,
+        "relevant_unit_ids": [
+          "beichen-bank-2024#2024-年度主要指标"
+        ],
+        "refused": true,
+        "refusal_correct": true,
+        "answer_correct": null,
+        "answer": "无法根据当前离线文档可靠回答，因此拒答。",
+        "reason": "unsupported_multi_metric_question",
+        "evidence_refs": [],
+        "evidence_unit_ids": [],
+        "evidence_valid": true,
+        "evidence_recall": 0.0,
+        "supported_answer": null,
+        "calculator_value": null,
+        "calculation_correct": null,
+        "steps": 1,
+        "termination": "refused",
+        "system_error": null
+      },
+      {
+        "id": "ambiguous-beichen-missing-period",
+        "status": "refused",
+        "type": "ambiguous_period",
+        "expected_refused": true,
+        "relevant_unit_ids": [
+          "beichen-bank-2024#2023-年度可比指标",
+          "beichen-bank-2024#2024-年度主要指标"
+        ],
+        "refused": true,
+        "refusal_correct": true,
+        "answer_correct": null,
+        "answer": "无法根据当前离线文档可靠回答，因此拒答。",
+        "reason": "ambiguous_report_period",
+        "evidence_refs": [],
+        "evidence_unit_ids": [],
+        "evidence_valid": true,
+        "evidence_recall": 0.0,
+        "supported_answer": null,
+        "calculator_value": null,
+        "calculation_correct": null,
+        "steps": 1,
+        "termination": "refused",
+        "system_error": null
+      },
+      {
+        "id": "limit-beichen-three-period-sum",
+        "status": "refused",
+        "type": "multi_period",
+        "expected_refused": true,
+        "relevant_unit_ids": [],
+        "refused": true,
+        "refusal_correct": true,
+        "answer_correct": null,
+        "answer": "无法根据当前离线文档可靠回答，因此拒答。",
+        "reason": "too_many_periods",
+        "evidence_refs": [],
+        "evidence_unit_ids": [],
+        "evidence_valid": true,
+        "evidence_recall": null,
+        "supported_answer": null,
+        "calculator_value": null,
+        "calculation_correct": null,
+        "steps": 0,
+        "termination": "refused",
+        "system_error": null
+      },
+      {
+        "id": "limit-beichen-three-operand-sum",
+        "status": "refused",
+        "type": "multi_metric",
+        "expected_refused": true,
+        "relevant_unit_ids": [
+          "beichen-bank-2024#2024-年度主要指标"
+        ],
+        "refused": true,
+        "refusal_correct": true,
+        "answer_correct": null,
+        "answer": "无法根据当前离线文档可靠回答，因此拒答。",
+        "reason": "unsupported_operand_count",
+        "evidence_refs": [],
+        "evidence_unit_ids": [],
+        "evidence_valid": true,
+        "evidence_recall": 0.0,
+        "supported_answer": null,
+        "calculator_value": null,
+        "calculation_correct": null,
+        "steps": 1,
+        "termination": "refused",
+        "system_error": null
+      }
+    ]
+  },
+  "notes": [
+    "Retrieval metrics use raw ranked lists before reranking and exclude only cases without gold labels.",
+    "Answer accuracy keeps all answerable cases in its denominator; abnormal outcomes are failures.",
+    "Supported answers require complete valid final gold evidence and, when calculation gold exists, a correct validated calculation.",
+    "Calculator checks require one normal successful call and whitespace-insensitive exact expression equality, not arithmetic equivalence.",
+    "No LLM or semantic embedding model is used; all values are computed at run time."
+  ],
+  "reproducibility": {
+    "package_version": "0.1.0",
+    "python_version": "3.11.4",
+    "k": 5,
+    "effective_retrieval": {
+      "top_k": 4,
+      "bm25_k1": 1.5,
+      "bm25_b": 0.75,
+      "hash_dimensions": 128,
+      "rrf_k": 60,
+      "coverage_weight": 0.25
+    },
+    "effective_workflow": {
+      "max_steps": 6,
+      "max_retries": 1,
+      "min_coverage": 0.7,
+      "tool_timeout_seconds": 5.0
+    },
+    "config_sha256": "sha256:4a4195bfb87a212d8dd553cf83f4f8679aeb1c10450a329a6e981dbf6e47eddc",
+    "dataset_sha256": "sha256:e7a4a6441f1997e2e90b426b9742a14a9805a3843fce29fab74fa41595c8ee8d",
+    "corpus_sha256": "sha256:7aedee035c5df7daaef0f7b6f21399aaf5c2a632982c33658930c843b863a270",
+    "document_count": 3,
+    "unit_count": 18,
+    "case_count": 22
+  }
+}
