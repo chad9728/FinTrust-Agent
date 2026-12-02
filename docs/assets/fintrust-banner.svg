@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="title desc">
+  <title id="title">FinTrust-Agent — reliable financial document QA</title>
+  <desc id="desc">Evidence traceability, verified calculation, explicit refusal, and reproducible evaluation.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07111f"/>
+      <stop offset="0.58" stop-color="#102a43"/>
+      <stop offset="1" stop-color="#0f3d3e"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2dd4bf"/>
+      <stop offset="1" stop-color="#60a5fa"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="18" flood-color="#000000" flood-opacity="0.24"/>
+    </filter>
+  </defs>
+
+  <rect width="1280" height="360" rx="28" fill="url(#background)"/>
+  <rect width="1280" height="360" rx="28" fill="url(#grid)"/>
+  <circle cx="1160" cy="-40" r="250" fill="#2dd4bf" opacity="0.07"/>
+  <circle cx="790" cy="390" r="230" fill="#60a5fa" opacity="0.05"/>
+  <rect x="72" y="52" width="6" height="236" rx="3" fill="url(#accent)"/>
+
+  <text x="104" y="72" fill="#5eead4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" font-weight="600" letter-spacing="2.4">RELIABLE FINANCIAL AI · OFFLINE MVP</text>
+  <text x="100" y="151" fill="#f8fafc" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="66" font-weight="750" letter-spacing="-2">FinTrust<tspan fill="#2dd4bf">-Agent</tspan></text>
+  <text x="104" y="199" fill="#e2e8f0" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="500">金融文档问答 · 证据可追溯 · 计算可验证 · 无依据拒答</text>
+  <text x="104" y="234" fill="#94a3b8" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="19">Evidence-grounded answers, deterministic tools, and regression-first evaluation.</text>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="600">
+    <rect x="104" y="274" width="126" height="34" rx="17" fill="#134e4a" stroke="#2dd4bf" stroke-opacity="0.35"/>
+    <text x="167" y="296" fill="#99f6e4" text-anchor="middle">Python 3.10+</text>
+    <rect x="242" y="274" width="176" height="34" rx="17" fill="#172554" stroke="#60a5fa" stroke-opacity="0.35"/>
+    <text x="330" y="296" fill="#bfdbfe" text-anchor="middle">Standard library only</text>
+    <rect x="430" y="274" width="210" height="34" rx="17" fill="#292524" stroke="#fbbf24" stroke-opacity="0.3"/>
+    <text x="535" y="296" fill="#fde68a" text-anchor="middle">22 synthetic eval cases</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="872" y="58" width="326" height="244" rx="22" fill="#0b1627" fill-opacity="0.94" stroke="#94a3b8" stroke-opacity="0.2"/>
+    <text x="902" y="94" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="2">RELIABILITY CONTRACT</text>
+    <line x1="902" y1="111" x2="1168" y2="111" stroke="#334155"/>
+
+    <circle cx="910" cy="143" r="6" fill="#2dd4bf"/>
+    <text x="930" y="140" fill="#f1f5f9" font-family="Inter, Segoe UI, sans-serif" font-size="16" font-weight="650">EVIDENCE</text>
+    <text x="930" y="162" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">unit_id + SHA-256</text>
+
+    <circle cx="910" cy="199" r="6" fill="#60a5fa"/>
+    <text x="930" y="196" fill="#f1f5f9" font-family="Inter, Segoe UI, sans-serif" font-size="16" font-weight="650">CALCULATION</text>
+    <text x="930" y="218" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">safe AST + exact trace</text>
+
+    <circle cx="910" cy="255" r="6" fill="#fbbf24"/>
+    <text x="930" y="252" fill="#f1f5f9" font-family="Inter, Segoe UI, sans-serif" font-size="16" font-weight="650">REFUSAL</text>
+    <text x="930" y="274" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">explicit structured reason</text>
+  </g>
+</svg>
